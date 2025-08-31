@@ -1,0 +1,141 @@
+{
+  "month": "2021-11",
+  "fetchedAt": "2025-08-08T21:25:49.648Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 1,
+      "transactions": [
+        {
+          "date": "2021-10-21T21:00:00.000Z",
+          "description": "דמי כרטיס הנחה",
+          "amount": 0,
+          "currency": "ILS",
+          "identifier": 69176528,
+          "processedDate": "2021-11-01T22:00:00.000Z",
+          "memo": "הנחה 15.90      ש\"ח מימון כל א"
+        }
+      ]
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 11,
+      "transactions": [
+        {
+          "date": "2021-11-03T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -129.5,
+          "currency": "ILS",
+          "identifier": 119235571,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-03T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -115,
+          "currency": "ILS",
+          "identifier": 119235572,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-03T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -7,
+          "currency": "ILS",
+          "identifier": 120156807,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-06T22:00:00.000Z",
+          "description": "תחנת סונול קרן אור י",
+          "amount": -183.71,
+          "currency": "ILS",
+          "identifier": 130019136,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-06T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -7,
+          "currency": "ILS",
+          "identifier": 133771705,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-07T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -7,
+          "currency": "ILS",
+          "identifier": 137782244,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-09T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -7,
+          "currency": "ILS",
+          "identifier": 148095777,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-13T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -7,
+          "currency": "ILS",
+          "identifier": 157501155,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-14T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -7,
+          "currency": "ILS",
+          "identifier": 162590031,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-15T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -12,
+          "currency": "ILS",
+          "identifier": 166769486,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-16T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -33.5,
+          "currency": "ILS",
+          "identifier": 169632467,
+          "processedDate": "2021-11-19T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

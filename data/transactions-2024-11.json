@@ -1,0 +1,276 @@
+{
+  "month": "2024-11",
+  "fetchedAt": "2025-08-09T09:24:23.701Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 14,
+      "transactions": [
+        {
+          "date": "2024-10-15T21:00:00.000Z",
+          "description": "הפניקס רכב חובה",
+          "amount": -484,
+          "currency": "ILS",
+          "identifier": 582210949,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": "תשלום 5  מתוך 5"
+        },
+        {
+          "date": "2024-09-29T21:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 257130590,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-01T21:00:00.000Z",
+          "description": "קרן מכבי- חיוב",
+          "amount": -102.98,
+          "currency": "ILS",
+          "identifier": 168460343,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-09T21:00:00.000Z",
+          "description": "קנס חניה הרצ' מילאון",
+          "amount": -250,
+          "currency": "ILS",
+          "identifier": 201065107,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-09T21:00:00.000Z",
+          "description": "עיריית תא יפו חניה ח",
+          "amount": -500,
+          "currency": "ILS",
+          "identifier": 201297906,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-21T21:00:00.000Z",
+          "description": "פרופיט יהוד - הו\"ק",
+          "amount": -159,
+          "currency": "ILS",
+          "identifier": 254848083,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-27T22:00:00.000Z",
+          "description": "דלק מנטה יהוד",
+          "amount": -215.33,
+          "currency": "ILS",
+          "identifier": 286634985,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-28T22:00:00.000Z",
+          "description": "קיי אס פי מחשבים הרצ",
+          "amount": -384,
+          "currency": "ILS",
+          "identifier": 295484935,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-28T22:00:00.000Z",
+          "description": "הפניקס ביטוח",
+          "amount": -362,
+          "currency": "ILS",
+          "identifier": 296759630,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-06T21:00:00.000Z",
+          "description": "PW GAMEFORGE EU",
+          "amount": -101.05,
+          "currency": "ILS",
+          "identifier": 185373337,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-14T21:00:00.000Z",
+          "description": "PAYPAL  ALIPAY EUR",
+          "amount": -188.88,
+          "currency": "ILS",
+          "identifier": 232369685,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-15T21:00:00.000Z",
+          "description": "PW GAMEFORGE EU",
+          "amount": -100.77,
+          "currency": "ILS",
+          "identifier": 226420143,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-15T21:00:00.000Z",
+          "description": "PW GAMEFORGE EU",
+          "amount": -207.06,
+          "currency": "ILS",
+          "identifier": 226420144,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-24T21:00:00.000Z",
+          "description": "GOOGLE ONE AI PREMIU",
+          "amount": -74.9,
+          "currency": "ILS",
+          "identifier": 262097815,
+          "processedDate": "2024-11-01T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 13,
+      "transactions": [
+        {
+          "date": "2024-10-24T21:00:00.000Z",
+          "description": "החומוס של נרי",
+          "amount": -285,
+          "currency": "ILS",
+          "identifier": 282047317,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-28T22:00:00.000Z",
+          "description": "העברה בBIT",
+          "amount": -150,
+          "currency": "ILS",
+          "identifier": 290165587,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-29T22:00:00.000Z",
+          "description": "קנדי טאוור",
+          "amount": -49.9,
+          "currency": "ILS",
+          "identifier": 302545397,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-29T22:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 302551795,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-10-30T22:00:00.000Z",
+          "description": "העברה בBIT",
+          "amount": -50,
+          "currency": "ILS",
+          "identifier": 307690465,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-02T22:00:00.000Z",
+          "description": "יקיר שניצל דינר",
+          "amount": -60,
+          "currency": "ILS",
+          "identifier": 319100492,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-02T22:00:00.000Z",
+          "description": "סופר זול יהודה",
+          "amount": -19.8,
+          "currency": "ILS",
+          "identifier": 320631638,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-03T22:00:00.000Z",
+          "description": "מסעדת אבו חסן",
+          "amount": -43,
+          "currency": "ILS",
+          "identifier": 325571274,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-03T22:00:00.000Z",
+          "description": "דיין גרופ בע\"מ",
+          "amount": -364.6,
+          "currency": "ILS",
+          "identifier": 325575282,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-10T22:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 360632617,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-13T22:00:00.000Z",
+          "description": "מלו ביץ",
+          "amount": -83,
+          "currency": "ILS",
+          "identifier": 378044958,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-16T22:00:00.000Z",
+          "description": "סופר זול יהודה",
+          "amount": -168.4,
+          "currency": "ILS",
+          "identifier": 388952238,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-16T22:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 394253289,
+          "processedDate": "2024-11-19T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

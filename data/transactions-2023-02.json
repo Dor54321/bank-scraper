@@ -1,0 +1,348 @@
+{
+  "month": "2023-02",
+  "fetchedAt": "2025-08-09T08:26:24.152Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 29,
+      "transactions": [
+        {
+          "date": "2023-01-28T22:00:00.000Z",
+          "description": "דר דנה גרינפלד",
+          "amount": -2000,
+          "currency": "ILS",
+          "identifier": 129664834,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": "תשלום 8  מתוך 10"
+        },
+        {
+          "date": "2023-01-16T22:00:00.000Z",
+          "description": "סיטי דיל",
+          "amount": -266.33,
+          "currency": "ILS",
+          "identifier": 777364087,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": "תשלום 3  מתוך 6"
+        },
+        {
+          "date": "2022-12-30T22:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 80740840,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-01T22:00:00.000Z",
+          "description": "קרן מכבי- חיוב",
+          "amount": -9.49,
+          "currency": "ILS",
+          "identifier": 993133742,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-03T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -7.5,
+          "currency": "ILS",
+          "identifier": 2155078,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-03T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -27,
+          "currency": "ILS",
+          "identifier": 3739432,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-04T22:00:00.000Z",
+          "description": "פיצה הר סיני",
+          "amount": -10,
+          "currency": "ILS",
+          "identifier": 2657257,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-05T22:00:00.000Z",
+          "description": "בי דראגסטורס אסותא ר",
+          "amount": -130.47,
+          "currency": "ILS",
+          "identifier": 12593335,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": "הנחה 8.33       ש\"ח חבר"
+        },
+        {
+          "date": "2023-01-05T22:00:00.000Z",
+          "description": "אר קפה אסותא",
+          "amount": -62,
+          "currency": "ILS",
+          "identifier": 13012315,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-08T22:00:00.000Z",
+          "description": "אי.אמ.פי.אמ בע\"מ",
+          "amount": -89.7,
+          "currency": "ILS",
+          "identifier": 21577024,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-08T22:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -8,
+          "currency": "ILS",
+          "identifier": 22831355,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-08T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -27,
+          "currency": "ILS",
+          "identifier": 22832638,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-09T22:00:00.000Z",
+          "description": "טעינות \"חבר שלי\"",
+          "amount": -800,
+          "currency": "ILS",
+          "identifier": 26457002,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-10T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -27,
+          "currency": "ILS",
+          "identifier": 33356714,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-11T22:00:00.000Z",
+          "description": "בשדות ירקניה רמת השר",
+          "amount": -157,
+          "currency": "ILS",
+          "identifier": 36618613,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-14T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -27,
+          "currency": "ILS",
+          "identifier": 49007410,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-15T22:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -8,
+          "currency": "ILS",
+          "identifier": 53515397,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-15T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -28,
+          "currency": "ILS",
+          "identifier": 53516793,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-16T22:00:00.000Z",
+          "description": "מיב\"ע נהיגה נכונה",
+          "amount": -204,
+          "currency": "ILS",
+          "identifier": 57572148,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-17T22:00:00.000Z",
+          "description": "פורט 19",
+          "amount": -59,
+          "currency": "ILS",
+          "identifier": 62837280,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-22T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -55,
+          "currency": "ILS",
+          "identifier": 84709496,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-25T22:00:00.000Z",
+          "description": "WOLT",
+          "amount": -361,
+          "currency": "ILS",
+          "identifier": 104680286,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-25T22:00:00.000Z",
+          "description": "תחנת סונול קרן אור י",
+          "amount": -231.21,
+          "currency": "ILS",
+          "identifier": 104700307,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-28T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -83,
+          "currency": "ILS",
+          "identifier": 117531616,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-28T22:00:00.000Z",
+          "description": "עיריית יהוד מונוסון",
+          "amount": -398,
+          "currency": "ILS",
+          "identifier": 119172809,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-28T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -55,
+          "currency": "ILS",
+          "identifier": 119520207,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-30T22:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -8,
+          "currency": "ILS",
+          "identifier": 128864511,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-30T22:00:00.000Z",
+          "description": "פורט 19",
+          "amount": -59,
+          "currency": "ILS",
+          "identifier": 128867294,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-12T22:00:00.000Z",
+          "description": "SPOTIFYIL",
+          "amount": -9.95,
+          "currency": "ILS",
+          "identifier": 37704689,
+          "processedDate": "2023-02-01T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 6,
+      "transactions": [
+        {
+          "date": "2023-01-17T22:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -42,
+          "currency": "ILS",
+          "identifier": 67497751,
+          "processedDate": "2023-02-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-17T22:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -40,
+          "currency": "ILS",
+          "identifier": 67497752,
+          "processedDate": "2023-02-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-19T22:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -39,
+          "currency": "ILS",
+          "identifier": 72942860,
+          "processedDate": "2023-02-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-24T22:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -42,
+          "currency": "ILS",
+          "identifier": 98877870,
+          "processedDate": "2023-02-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-30T22:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -40,
+          "currency": "ILS",
+          "identifier": 124865866,
+          "processedDate": "2023-02-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-01-30T22:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -42,
+          "currency": "ILS",
+          "identifier": 129054938,
+          "processedDate": "2023-02-19T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

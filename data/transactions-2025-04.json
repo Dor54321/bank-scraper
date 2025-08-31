@@ -1,0 +1,555 @@
+{
+  "month": "2025-04",
+  "fetchedAt": "2025-08-08T20:23:20.953Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 55,
+      "transactions": [
+        {
+          "date": "2025-03-02T22:00:00.000Z",
+          "description": "GO MOBILE",
+          "amount": -539.33,
+          "currency": "ILS",
+          "identifier": 803642295,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": "תשלום 2  מתוך 3"
+        },
+        {
+          "date": "2025-02-27T22:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 47632340,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-02T22:00:00.000Z",
+          "description": "פז YELLOW זיו און",
+          "amount": -208.56,
+          "currency": "ILS",
+          "identifier": 946962861,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-02T22:00:00.000Z",
+          "description": "קרן מכבי- חיוב",
+          "amount": -104.03,
+          "currency": "ILS",
+          "identifier": 949200830,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-02T22:00:00.000Z",
+          "description": "אוטו ציון יהוד בעמ-צ",
+          "amount": -149,
+          "currency": "ILS",
+          "identifier": 954668057,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-03T22:00:00.000Z",
+          "description": "מקס איט פיננסים בע\"מ",
+          "amount": -114.13,
+          "currency": "ILS",
+          "identifier": 956139925,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-04T22:00:00.000Z",
+          "description": "מקדונלדס נתבג דיוטי",
+          "amount": -75.5,
+          "currency": "ILS",
+          "identifier": 960394779,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-04T22:00:00.000Z",
+          "description": "הפניקס ביטוח",
+          "amount": -219,
+          "currency": "ILS",
+          "identifier": 960903140,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-04T22:00:00.000Z",
+          "description": "אילנס רוטנדה מרכזית",
+          "amount": -13.7,
+          "currency": "ILS",
+          "identifier": 960904903,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-08T22:00:00.000Z",
+          "description": "אצטרובל פרחים",
+          "amount": -225,
+          "currency": "ILS",
+          "identifier": 970773723,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-20T22:00:00.000Z",
+          "description": "פרופיט יהוד - הו\"ק",
+          "amount": -169,
+          "currency": "ILS",
+          "identifier": 45168860,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-23T22:00:00.000Z",
+          "description": "טנדורי",
+          "amount": -170,
+          "currency": "ILS",
+          "identifier": 54894497,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-27T22:00:00.000Z",
+          "description": "טיטי מרקט",
+          "amount": -26.46,
+          "currency": "ILS",
+          "identifier": 91538841,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-28T21:00:00.000Z",
+          "description": "המוסד להמבורגרים",
+          "amount": -57,
+          "currency": "ILS",
+          "identifier": 90641815,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-29T21:00:00.000Z",
+          "description": "כביש 6 חוצה צפון בע\"",
+          "amount": -4.84,
+          "currency": "ILS",
+          "identifier": 97062074,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-30T21:00:00.000Z",
+          "description": "דור אלון אור יהודה",
+          "amount": -209.56,
+          "currency": "ILS",
+          "identifier": 101611998,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-30T21:00:00.000Z",
+          "description": "קונדיטוריה מתילדה יה",
+          "amount": -100,
+          "currency": "ILS",
+          "identifier": 103605343,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-04T22:00:00.000Z",
+          "description": "COSTA AUH MIDFIELD A",
+          "amount": -28.29,
+          "currency": "ILS",
+          "identifier": 962357710,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-05T22:00:00.000Z",
+          "description": "LAWSON",
+          "amount": -14.82,
+          "currency": "ILS",
+          "identifier": 968680143,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-05T22:00:00.000Z",
+          "description": "FAMILYMART",
+          "amount": -8.55,
+          "currency": "ILS",
+          "identifier": 981382133,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-06T22:00:00.000Z",
+          "description": "ON SPORTSWEAR",
+          "amount": -525.72,
+          "currency": "ILS",
+          "identifier": 966725943,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-06T22:00:00.000Z",
+          "description": "FAMILYMART",
+          "amount": -18.68,
+          "currency": "ILS",
+          "identifier": 981382216,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-06T22:00:00.000Z",
+          "description": "UNIQLO CO  LTD",
+          "amount": -620.34,
+          "currency": "ILS",
+          "identifier": 981382730,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-07T22:00:00.000Z",
+          "description": "JR EAST RESTAURANTS",
+          "amount": -33,
+          "currency": "ILS",
+          "identifier": 981052203,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-07T22:00:00.000Z",
+          "description": "FUKUDAYA",
+          "amount": -50.77,
+          "currency": "ILS",
+          "identifier": 981381943,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-08T22:00:00.000Z",
+          "description": "SUGI PHARMACY",
+          "amount": -189.34,
+          "currency": "ILS",
+          "identifier": 993874238,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-09T22:00:00.000Z",
+          "description": "DAIKOKU DRUG",
+          "amount": -232.65,
+          "currency": "ILS",
+          "identifier": 987754959,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-09T22:00:00.000Z",
+          "description": "FAMILYMART",
+          "amount": -8.11,
+          "currency": "ILS",
+          "identifier": 999701858,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-10T22:00:00.000Z",
+          "description": "GUF DOUTONBORI",
+          "amount": -180.04,
+          "currency": "ILS",
+          "identifier": 3634223,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-10T22:00:00.000Z",
+          "description": "TSURUHA DRUG",
+          "amount": -31.02,
+          "currency": "ILS",
+          "identifier": 3710434,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-10T22:00:00.000Z",
+          "description": "ICHIRAN NAMBAMIDOSUJ",
+          "amount": -180.04,
+          "currency": "ILS",
+          "identifier": 999429099,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-10T22:00:00.000Z",
+          "description": "GURIZURI  AMEMURASAN",
+          "amount": -194.73,
+          "currency": "ILS",
+          "identifier": 999598290,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-11T22:00:00.000Z",
+          "description": "AMAZON CO JP",
+          "amount": -1440.38,
+          "currency": "ILS",
+          "identifier": 3768339,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-11T22:00:00.000Z",
+          "description": "SANDORATSUGU",
+          "amount": -327.54,
+          "currency": "ILS",
+          "identifier": 23713216,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-12T22:00:00.000Z",
+          "description": "SQ SHINKYOGOKUHASHIY",
+          "amount": -142.09,
+          "currency": "ILS",
+          "identifier": 6776381,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-12T22:00:00.000Z",
+          "description": "UTANOKOJISANKIYUMATO",
+          "amount": -54.39,
+          "currency": "ILS",
+          "identifier": 6776915,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-12T22:00:00.000Z",
+          "description": "FAMILYMART",
+          "amount": -39.3,
+          "currency": "ILS",
+          "identifier": 18346097,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-12T22:00:00.000Z",
+          "description": "SANDORATSUGU",
+          "amount": -203.93,
+          "currency": "ILS",
+          "identifier": 23713218,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-14T22:00:00.000Z",
+          "description": "UNIQLO CO  LTD",
+          "amount": -1407.72,
+          "currency": "ILS",
+          "identifier": 18346981,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-14T22:00:00.000Z",
+          "description": "UNIQLO CO  LTD",
+          "amount": -1119.72,
+          "currency": "ILS",
+          "identifier": 18346982,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-14T22:00:00.000Z",
+          "description": "GOOD NATURE STATION",
+          "amount": -22.07,
+          "currency": "ILS",
+          "identifier": 18393427,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-15T22:00:00.000Z",
+          "description": "KYOTO LOFT",
+          "amount": -139.37,
+          "currency": "ILS",
+          "identifier": 23524457,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-15T22:00:00.000Z",
+          "description": "G U CO  LTD",
+          "amount": -284.61,
+          "currency": "ILS",
+          "identifier": 23670884,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-17T22:00:00.000Z",
+          "description": "UNIQLO CO  LTD",
+          "amount": -1082.85,
+          "currency": "ILS",
+          "identifier": 34495572,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-18T22:00:00.000Z",
+          "description": "AMAZON CO JP",
+          "amount": -89,
+          "currency": "ILS",
+          "identifier": 39226014,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-18T22:00:00.000Z",
+          "description": "AMAZON CO JP",
+          "amount": -571.63,
+          "currency": "ILS",
+          "identifier": 39226028,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-18T22:00:00.000Z",
+          "description": "AMAZON CO JP",
+          "amount": -176.27,
+          "currency": "ILS",
+          "identifier": 39226029,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-18T22:00:00.000Z",
+          "description": "MEGADONQUIJOTE SHIBU",
+          "amount": -823.83,
+          "currency": "ILS",
+          "identifier": 39296095,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-19T22:00:00.000Z",
+          "description": "WEBSHARE  RNW PROXY",
+          "amount": -22.62,
+          "currency": "ILS",
+          "identifier": 34627770,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-19T22:00:00.000Z",
+          "description": "AMAZON CO JP",
+          "amount": -427.96,
+          "currency": "ILS",
+          "identifier": 41009925,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-19T22:00:00.000Z",
+          "description": "MCDONALD S",
+          "amount": -51.55,
+          "currency": "ILS",
+          "identifier": 53104385,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-20T22:00:00.000Z",
+          "description": "ETIHAD AIRWAYS PAC U",
+          "amount": -94.88,
+          "currency": "ILS",
+          "identifier": 41016500,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-20T22:00:00.000Z",
+          "description": "DONQUIJOTE SHINJUKUK",
+          "amount": -484.33,
+          "currency": "ILS",
+          "identifier": 47356042,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-04T22:00:00.000Z",
+          "description": "SP ALWAYS MOBILE CA",
+          "amount": -37,
+          "currency": "ILS",
+          "identifier": 962359044,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-24T22:00:00.000Z",
+          "description": "GOOGLE ONE",
+          "amount": -74.9,
+          "currency": "ILS",
+          "identifier": 59403345,
+          "processedDate": "2025-04-01T21:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 3,
+      "transactions": [
+        {
+          "date": "2025-03-25T22:00:00.000Z",
+          "description": "מכון פלקס-צמרת",
+          "amount": -1000,
+          "currency": "ILS",
+          "identifier": 71392300,
+          "processedDate": "2025-04-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-25T22:00:00.000Z",
+          "description": "מכבי שרותי בריאות",
+          "amount": -32,
+          "currency": "ILS",
+          "identifier": 75269739,
+          "processedDate": "2025-04-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-03-25T22:00:00.000Z",
+          "description": "יעד חברה לפיתוח גבעת",
+          "amount": -35,
+          "currency": "ILS",
+          "identifier": 77107720,
+          "processedDate": "2025-04-19T21:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

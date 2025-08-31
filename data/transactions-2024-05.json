@@ -1,0 +1,411 @@
+{
+  "month": "2024-05",
+  "fetchedAt": "2025-08-09T09:01:47.277Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 17,
+      "transactions": [
+        {
+          "date": "2024-03-30T21:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 298812064,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-03-31T21:00:00.000Z",
+          "description": "איבנטבאז כרטיסים לאי",
+          "amount": -150,
+          "currency": "ILS",
+          "identifier": 189884719,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-03-31T21:00:00.000Z",
+          "description": "איבנטבאז כרטיסים לאי",
+          "amount": -110,
+          "currency": "ILS",
+          "identifier": 189884720,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-01T21:00:00.000Z",
+          "description": "לוי שדות בעמ-יקב שדו",
+          "amount": -200,
+          "currency": "ILS",
+          "identifier": 195856810,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-02T21:00:00.000Z",
+          "description": "קרן מכבי- חיוב",
+          "amount": -95.44,
+          "currency": "ILS",
+          "identifier": 199929509,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-02T21:00:00.000Z",
+          "description": "כרטיסים GO OUT",
+          "amount": -97.07,
+          "currency": "ILS",
+          "identifier": 200831392,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-02T21:00:00.000Z",
+          "description": "מינה טומיי יהוד",
+          "amount": -85,
+          "currency": "ILS",
+          "identifier": 201686187,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-13T21:00:00.000Z",
+          "description": "דלק מנטה יהוד",
+          "amount": -261.24,
+          "currency": "ILS",
+          "identifier": 251009455,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-14T21:00:00.000Z",
+          "description": "ג'ירף קפה הרצליה",
+          "amount": -164,
+          "currency": "ILS",
+          "identifier": 260110302,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-16T21:00:00.000Z",
+          "description": "פיאנו פיאנו נמל תל א",
+          "amount": -250,
+          "currency": "ILS",
+          "identifier": 269444998,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-17T21:00:00.000Z",
+          "description": "ביתא קפה סביון",
+          "amount": -85,
+          "currency": "ILS",
+          "identifier": 276533402,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-20T21:00:00.000Z",
+          "description": "דור- יהוד",
+          "amount": -236.23,
+          "currency": "ILS",
+          "identifier": 298641434,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-21T21:00:00.000Z",
+          "description": "פרופיט יהוד - הו\"ק",
+          "amount": -159,
+          "currency": "ILS",
+          "identifier": 298592423,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-24T21:00:00.000Z",
+          "description": "מ.התחבורה-פנגו מוביט",
+          "amount": -27.5,
+          "currency": "ILS",
+          "identifier": 313476134,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-24T21:00:00.000Z",
+          "description": "מינה טומיי יהוד",
+          "amount": -277,
+          "currency": "ILS",
+          "identifier": 317630676,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-26T21:00:00.000Z",
+          "description": "WOLT",
+          "amount": -304,
+          "currency": "ILS",
+          "identifier": 326259440,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-27T21:00:00.000Z",
+          "description": "WOLT",
+          "amount": -168,
+          "currency": "ILS",
+          "identifier": 333591501,
+          "processedDate": "2024-05-01T21:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 25,
+      "transactions": [
+        {
+          "date": "2024-04-17T21:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -120,
+          "currency": "ILS",
+          "identifier": 276404000,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-17T21:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -182,
+          "currency": "ILS",
+          "identifier": 276404001,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-17T21:00:00.000Z",
+          "description": "פיצה נינגה יהוד",
+          "amount": -105,
+          "currency": "ILS",
+          "identifier": 277966300,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-19T21:00:00.000Z",
+          "description": "אי.אמ.פי.אמ בע\"מ",
+          "amount": -156.65,
+          "currency": "ILS",
+          "identifier": 284576848,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-20T21:00:00.000Z",
+          "description": "טיטי מרקט",
+          "amount": -7,
+          "currency": "ILS",
+          "identifier": 295225638,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-22T21:00:00.000Z",
+          "description": "הוואנה מיוזיק קלאב",
+          "amount": -50,
+          "currency": "ILS",
+          "identifier": 301107011,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-24T21:00:00.000Z",
+          "description": "גוד פארם בע\"מ",
+          "amount": -213.3,
+          "currency": "ILS",
+          "identifier": 316258428,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-27T21:00:00.000Z",
+          "description": "פז YELLOW סביון",
+          "amount": -241.32,
+          "currency": "ILS",
+          "identifier": 331747467,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-27T21:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -40,
+          "currency": "ILS",
+          "identifier": 338233473,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-29T21:00:00.000Z",
+          "description": "דלק מנטה יהוד",
+          "amount": -70.61,
+          "currency": "ILS",
+          "identifier": 336053136,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-29T21:00:00.000Z",
+          "description": "טבע בריא",
+          "amount": -399.9,
+          "currency": "ILS",
+          "identifier": 338157388,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-30T21:00:00.000Z",
+          "description": "אלון הפקות",
+          "amount": -35,
+          "currency": "ILS",
+          "identifier": 345096045,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-04-29T21:00:00.000Z",
+          "description": "הוואנה מיוזיק קלאב",
+          "amount": -50,
+          "currency": "ILS",
+          "identifier": 358401346,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-03T21:00:00.000Z",
+          "description": "rothers local burger",
+          "amount": -75,
+          "currency": "ILS",
+          "identifier": 357635833,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-06T21:00:00.000Z",
+          "description": "הוואנה מיוזיק קלאב",
+          "amount": -140,
+          "currency": "ILS",
+          "identifier": 373673568,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-07T21:00:00.000Z",
+          "description": "המלביה יזמות בע\"מ",
+          "amount": -13,
+          "currency": "ILS",
+          "identifier": 378153383,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-11T21:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -40,
+          "currency": "ILS",
+          "identifier": 396326780,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-13T21:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -35,
+          "currency": "ILS",
+          "identifier": 403522400,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-14T21:00:00.000Z",
+          "description": "ח.א מסעדת הרצליה בע\"",
+          "amount": -43,
+          "currency": "ILS",
+          "identifier": 409410505,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-14T21:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 411515232,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-14T21:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 411515233,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-13T21:00:00.000Z",
+          "description": "הוואנה מיוזיק קלאב",
+          "amount": -40,
+          "currency": "ILS",
+          "identifier": 417722477,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-15T21:00:00.000Z",
+          "description": "פז YELLOW סביון",
+          "amount": -242.55,
+          "currency": "ILS",
+          "identifier": 412411501,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-15T21:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 417723110,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-05-17T21:00:00.000Z",
+          "description": "הוואנה מיוזיק קלאב",
+          "amount": -50,
+          "currency": "ILS",
+          "identifier": 424413727,
+          "processedDate": "2024-05-19T21:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

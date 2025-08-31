@@ -1,0 +1,133 @@
+{
+  "month": "2021-12",
+  "fetchedAt": "2025-08-08T21:28:08.377Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 1,
+      "transactions": [
+        {
+          "date": "2021-11-22T22:00:00.000Z",
+          "description": "דמי כרטיס הנחה",
+          "amount": 0,
+          "currency": "ILS",
+          "identifier": 202030985,
+          "processedDate": "2021-12-01T22:00:00.000Z",
+          "memo": "הנחה 15.90      ש\"ח מימון כל א"
+        }
+      ]
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 1,
+      "transactions": [
+        {
+          "date": "2021-11-12T22:00:00.000Z",
+          "description": "עמלת הנפקת כרטיס חלו",
+          "amount": -30,
+          "currency": "ILS",
+          "identifier": 225109243,
+          "processedDate": "2021-12-01T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 9,
+      "transactions": [
+        {
+          "date": "2021-11-22T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -15,
+          "currency": "ILS",
+          "identifier": 199607856,
+          "processedDate": "2021-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-23T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -4,
+          "currency": "ILS",
+          "identifier": 199607855,
+          "processedDate": "2021-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-27T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -10,
+          "currency": "ILS",
+          "identifier": 229265583,
+          "processedDate": "2021-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-28T22:00:00.000Z",
+          "description": "סונולהחוף",
+          "amount": -176.4,
+          "currency": "ILS",
+          "identifier": 225954196,
+          "processedDate": "2021-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-28T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -28,
+          "currency": "ILS",
+          "identifier": 227842006,
+          "processedDate": "2021-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-28T22:00:00.000Z",
+          "description": "תחנת החוף המנהרה",
+          "amount": -25,
+          "currency": "ILS",
+          "identifier": 229269488,
+          "processedDate": "2021-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-11-28T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -24,
+          "currency": "ILS",
+          "identifier": 238192866,
+          "processedDate": "2021-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-12-11T22:00:00.000Z",
+          "description": "זוזוברה בע\"מ-גמא",
+          "amount": -56,
+          "currency": "ILS",
+          "identifier": 276540001,
+          "processedDate": "2021-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2021-12-14T22:00:00.000Z",
+          "description": "מוסך צמיגי פרונט יוס",
+          "amount": -25,
+          "currency": "ILS",
+          "identifier": 295681605,
+          "processedDate": "2021-12-19T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

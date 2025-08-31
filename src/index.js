@@ -13,10 +13,13 @@ const pkg = JSON.parse(packageJsonContent.toString());
 
 async function run() {
   try {
+    const isHistoricalMode = process.env.HISTORICAL_SCRAPING === 'true';
     await doImport({
       skipEdit: true,
       onlyAccounts: undefined,
       cleanup: false,
+      since: isHistoricalMode ? '2020-01-01' : undefined,
+      futureMonthsToScrape: isHistoricalMode ? 0 : undefined,
     });
   } catch (err) {
     logger()

@@ -1,0 +1,213 @@
+{
+  "month": "2023-06",
+  "fetchedAt": "2025-08-09T08:33:31.810Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 18,
+      "transactions": [
+        {
+          "date": "2023-04-29T21:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 651346630,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-01T21:00:00.000Z",
+          "description": "קרן מכבי- חיוב",
+          "amount": -9.63,
+          "currency": "ILS",
+          "identifier": 556899012,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-08T21:00:00.000Z",
+          "description": "מ. התחבורה ר.רכב",
+          "amount": -1124,
+          "currency": "ILS",
+          "identifier": 587922978,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-08T21:00:00.000Z",
+          "description": "בראשית חלפים בע\"מ",
+          "amount": -5500,
+          "currency": "ILS",
+          "identifier": 589756018,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-10T21:00:00.000Z",
+          "description": "מכבי דנט מרפ\"ש רמת ג",
+          "amount": -133.4,
+          "currency": "ILS",
+          "identifier": 598135061,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-10T21:00:00.000Z",
+          "description": "הפניקס רכב חובה",
+          "amount": -26,
+          "currency": "ILS",
+          "identifier": 599903748,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-12T21:00:00.000Z",
+          "description": "גטאין בע\"מ-פאיימי",
+          "amount": -84.68,
+          "currency": "ILS",
+          "identifier": 604051211,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-15T21:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -78,
+          "currency": "ILS",
+          "identifier": 620628651,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-20T21:00:00.000Z",
+          "description": "סופר פארם ביג יהוד",
+          "amount": -92.4,
+          "currency": "ILS",
+          "identifier": 644280220,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-27T21:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -16,
+          "currency": "ILS",
+          "identifier": 683431662,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-28T21:00:00.000Z",
+          "description": "הפניקס ביטוח",
+          "amount": -54,
+          "currency": "ILS",
+          "identifier": 688907140,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-28T21:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -8,
+          "currency": "ILS",
+          "identifier": 690158002,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-30T21:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -17,
+          "currency": "ILS",
+          "identifier": 700324787,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-17T21:00:00.000Z",
+          "description": "PAYPAL  ALIPAYEU",
+          "amount": -219.52,
+          "currency": "ILS",
+          "identifier": 632437493,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-05T21:00:00.000Z",
+          "description": "PAYPAL  ALIPAYSINGA",
+          "amount": -248.9,
+          "currency": "ILS",
+          "identifier": 585776900,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-12T21:00:00.000Z",
+          "description": "SPOTIFYIL",
+          "amount": -19.9,
+          "currency": "ILS",
+          "identifier": 607584440,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-24T21:00:00.000Z",
+          "description": "PAYPAL  ALIPAYSINGA",
+          "amount": -197.94,
+          "currency": "ILS",
+          "identifier": 684006806,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-05-24T21:00:00.000Z",
+          "description": "PAYPAL  ALIPAYSINGA",
+          "amount": -36.82,
+          "currency": "ILS",
+          "identifier": 684006955,
+          "processedDate": "2023-06-01T21:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 2,
+      "transactions": [
+        {
+          "date": "2023-05-31T21:00:00.000Z",
+          "description": "העברה בBIT",
+          "amount": -56,
+          "currency": "ILS",
+          "identifier": 706666574,
+          "processedDate": "2023-06-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-06-06T21:00:00.000Z",
+          "description": "ישראלבודי בע\"מ",
+          "amount": -91,
+          "currency": "ILS",
+          "identifier": 730133032,
+          "processedDate": "2023-06-19T21:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

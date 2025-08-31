@@ -1,0 +1,41 @@
+{
+  "month": "2021-10",
+  "fetchedAt": "2025-08-08T21:24:21.671Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 1,
+      "transactions": [
+        {
+          "date": "2021-09-22T21:00:00.000Z",
+          "description": "דמי כרטיס הנחה",
+          "amount": 0,
+          "currency": "ILS",
+          "identifier": 948730562,
+          "processedDate": "2021-10-01T21:00:00.000Z",
+          "memo": "הנחה 15.90      ש\"ח מימון כל א"
+        }
+      ]
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 0,
+      "transactions": []
+    }
+  }
+}

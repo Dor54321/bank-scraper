@@ -1,0 +1,302 @@
+{
+  "month": "2025-07",
+  "fetchedAt": "2025-08-08T20:31:23.074Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 30,
+      "transactions": [
+        {
+          "date": "2025-06-18T21:00:00.000Z",
+          "description": "בית מרקחת ביאליק",
+          "amount": -103.19,
+          "currency": "ILS",
+          "identifier": 359396020,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": "תשלום 2  מתוך 3"
+        },
+        {
+          "date": "2025-05-29T21:00:00.000Z",
+          "description": "אוטו ציון יהוד בעמ-צ",
+          "amount": -292.34,
+          "currency": "ILS",
+          "identifier": 439100149,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": "תשלום 1  מתוך 3"
+        },
+        {
+          "date": "2025-05-30T21:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 537486439,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-05-31T21:00:00.000Z",
+          "description": "ביקורופא בע\"מ",
+          "amount": -25,
+          "currency": "ILS",
+          "identifier": 440982646,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-05-31T21:00:00.000Z",
+          "description": "אי.אמ.פי.אמ בע\"מ",
+          "amount": -35.9,
+          "currency": "ILS",
+          "identifier": 441855083,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-02T21:00:00.000Z",
+          "description": "PAYBOX",
+          "amount": -25,
+          "currency": "ILS",
+          "identifier": 445297625,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-03T21:00:00.000Z",
+          "description": "קרן מכבי- חיוב",
+          "amount": -106.71,
+          "currency": "ILS",
+          "identifier": 454644228,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-03T21:00:00.000Z",
+          "description": "אוטו ציון יהוד בעמ-צ",
+          "amount": 192,
+          "currency": "ILS",
+          "identifier": 460658325,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": "זיכוי"
+        },
+        {
+          "date": "2025-06-04T21:00:00.000Z",
+          "description": "נאופוליטן",
+          "amount": -175,
+          "currency": "ILS",
+          "identifier": 460035508,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-07T21:00:00.000Z",
+          "description": "ד\"ר אלעד ברקוביץ  רפ",
+          "amount": -700,
+          "currency": "ILS",
+          "identifier": 474132454,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": "תשלום 1  מתוך 2"
+        },
+        {
+          "date": "2025-06-08T21:00:00.000Z",
+          "description": "טוני ווספה",
+          "amount": -46.76,
+          "currency": "ILS",
+          "identifier": 479645138,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-09T21:00:00.000Z",
+          "description": "סופר פארם אור יהודה",
+          "amount": -166.52,
+          "currency": "ILS",
+          "identifier": 484665854,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-09T21:00:00.000Z",
+          "description": "סלטים",
+          "amount": -30,
+          "currency": "ILS",
+          "identifier": 486644201,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-10T21:00:00.000Z",
+          "description": "סופר-פארם הקניון הגד",
+          "amount": -24.5,
+          "currency": "ILS",
+          "identifier": 491165145,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-10T21:00:00.000Z",
+          "description": "מכבי שרותי בריאות",
+          "amount": -33,
+          "currency": "ILS",
+          "identifier": 491814662,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-15T21:00:00.000Z",
+          "description": "שופרסל שלי סביונים",
+          "amount": -17.9,
+          "currency": "ILS",
+          "identifier": 511122412,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-15T21:00:00.000Z",
+          "description": "טן יהוד-צמרת",
+          "amount": -120.79,
+          "currency": "ILS",
+          "identifier": 511863032,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-20T21:00:00.000Z",
+          "description": "פרופיט יהוד - הו\"ק",
+          "amount": -169,
+          "currency": "ILS",
+          "identifier": 531643575,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-25T21:00:00.000Z",
+          "description": "שלמה שרותי דרך",
+          "amount": -100,
+          "currency": "ILS",
+          "identifier": 565627332,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": "תשלום 1  מתוך 5"
+        },
+        {
+          "date": "2025-06-25T21:00:00.000Z",
+          "description": "הפניקס רכב חובה",
+          "amount": -276,
+          "currency": "ILS",
+          "identifier": 565649575,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": "תשלום 1  מתוך 10"
+        },
+        {
+          "date": "2025-06-26T21:00:00.000Z",
+          "description": "הפניקס ביטוח",
+          "amount": -354,
+          "currency": "ILS",
+          "identifier": 565633964,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-28T21:00:00.000Z",
+          "description": "דור אלון אור יהודה",
+          "amount": -221.45,
+          "currency": "ILS",
+          "identifier": 578975776,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-28T21:00:00.000Z",
+          "description": "סופר פארם אבן יהודה",
+          "amount": -83.52,
+          "currency": "ILS",
+          "identifier": 579918190,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-28T21:00:00.000Z",
+          "description": "על הדרך",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 580500850,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-28T21:00:00.000Z",
+          "description": "פיסטוק",
+          "amount": -16,
+          "currency": "ILS",
+          "identifier": 580505304,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-28T21:00:00.000Z",
+          "description": "פ.י.א.ו.ר שירותי ניה",
+          "amount": -27,
+          "currency": "ILS",
+          "identifier": 581102937,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-28T21:00:00.000Z",
+          "description": "חניון קניון מודיעין",
+          "amount": -5,
+          "currency": "ILS",
+          "identifier": 581105237,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-17T21:00:00.000Z",
+          "description": "WEBSHARE  RNW PROXY",
+          "amount": -21.23,
+          "currency": "ILS",
+          "identifier": 517962949,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-29T21:00:00.000Z",
+          "description": "BACKBLAZE INC",
+          "amount": -19.14,
+          "currency": "ILS",
+          "identifier": 588048390,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2025-06-11T21:00:00.000Z",
+          "description": "PAYPAL  ALIPAYSINGA",
+          "amount": -128.65,
+          "currency": "ILS",
+          "identifier": 509640133,
+          "processedDate": "2025-07-01T21:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 0,
+      "transactions": []
+    }
+  }
+}

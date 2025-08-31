@@ -1,0 +1,420 @@
+{
+  "month": "2023-12",
+  "fetchedAt": "2025-08-09T08:46:51.738Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 19,
+      "transactions": [
+        {
+          "date": "2023-11-10T22:00:00.000Z",
+          "description": "שופרסל יש חסד בארות",
+          "amount": -319.96,
+          "currency": "ILS",
+          "identifier": 360782854,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": "תשלום 2  מתוך 2"
+        },
+        {
+          "date": "2023-10-30T22:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 537188546,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-01T22:00:00.000Z",
+          "description": "קרן מכבי- חיוב",
+          "amount": -91.72,
+          "currency": "ILS",
+          "identifier": 451653280,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-02T22:00:00.000Z",
+          "description": "אנגוס בשרים טירה",
+          "amount": -252.95,
+          "currency": "ILS",
+          "identifier": 457370093,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-08T22:00:00.000Z",
+          "description": "שופרסל יש חסד בארות",
+          "amount": -616.9,
+          "currency": "ILS",
+          "identifier": 479086161,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-08T22:00:00.000Z",
+          "description": "טעינות \"חבר שלי\"",
+          "amount": -150,
+          "currency": "ILS",
+          "identifier": 479531898,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-09T22:00:00.000Z",
+          "description": "כהן ובניו",
+          "amount": -358,
+          "currency": "ILS",
+          "identifier": 486830996,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-11T22:00:00.000Z",
+          "description": "איקאה ראשל\"צ",
+          "amount": -1202,
+          "currency": "ILS",
+          "identifier": 490519308,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-13T22:00:00.000Z",
+          "description": "משתלת מסובים",
+          "amount": -213,
+          "currency": "ILS",
+          "identifier": 497994732,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-16T22:00:00.000Z",
+          "description": "זר פור יו אינטרנט",
+          "amount": -231.11,
+          "currency": "ILS",
+          "identifier": 516926250,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": "הנחה 10.89      ש\"ח חבר"
+        },
+        {
+          "date": "2023-11-20T22:00:00.000Z",
+          "description": "דר אלבגלי שלמה",
+          "amount": -400,
+          "currency": "ILS",
+          "identifier": 531412305,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-21T22:00:00.000Z",
+          "description": "פרופיט יהוד - הו\"ק",
+          "amount": -159,
+          "currency": "ILS",
+          "identifier": 535506883,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-25T22:00:00.000Z",
+          "description": "מ.התחבורה-פנגו מוביט",
+          "amount": -60.5,
+          "currency": "ILS",
+          "identifier": 547708258,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-25T22:00:00.000Z",
+          "description": "WOLT",
+          "amount": -215,
+          "currency": "ILS",
+          "identifier": 559406318,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-28T22:00:00.000Z",
+          "description": "רשות הטבע והגנים - ח",
+          "amount": -10,
+          "currency": "ILS",
+          "identifier": 577248394,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-30T22:00:00.000Z",
+          "description": "GETT",
+          "amount": -53.6,
+          "currency": "ILS",
+          "identifier": 581479166,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-24T22:00:00.000Z",
+          "description": "WIZZ AIR000WF3SGS",
+          "amount": 2227.01,
+          "currency": "ILS",
+          "identifier": 549797747,
+          "processedDate": "2023-11-26T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-10T22:00:00.000Z",
+          "description": "GOOGLE YOUTUBEPREMIU",
+          "amount": -23.9,
+          "currency": "ILS",
+          "identifier": 481968118,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-26T22:00:00.000Z",
+          "description": "GOOGLE STORAGE",
+          "amount": -8,
+          "currency": "ILS",
+          "identifier": 565708241,
+          "processedDate": "2023-12-01T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 24,
+      "transactions": [
+        {
+          "date": "2023-11-19T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -30,
+          "currency": "ILS",
+          "identifier": 526642900,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-25T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -4.5,
+          "currency": "ILS",
+          "identifier": 555353640,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-25T22:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -8,
+          "currency": "ILS",
+          "identifier": 559794378,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-28T22:00:00.000Z",
+          "description": "קפה גן סיפור הרצליה",
+          "amount": -125,
+          "currency": "ILS",
+          "identifier": 576494870,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-28T22:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -9,
+          "currency": "ILS",
+          "identifier": 578091654,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-30T22:00:00.000Z",
+          "description": "ביתא",
+          "amount": -50,
+          "currency": "ILS",
+          "identifier": 581792828,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-29T22:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -10,
+          "currency": "ILS",
+          "identifier": 589905032,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-11-30T22:00:00.000Z",
+          "description": "קרלו- יהוד",
+          "amount": -204.5,
+          "currency": "ILS",
+          "identifier": 589902815,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-01T22:00:00.000Z",
+          "description": "אי.אמ.פי.אמ בע\"מ",
+          "amount": -157.14,
+          "currency": "ILS",
+          "identifier": 587380829,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-02T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -108.2,
+          "currency": "ILS",
+          "identifier": 593303830,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-02T22:00:00.000Z",
+          "description": "העברה בBIT",
+          "amount": -21,
+          "currency": "ILS",
+          "identifier": 599903798,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-03T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -30,
+          "currency": "ILS",
+          "identifier": 599675431,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-04T22:00:00.000Z",
+          "description": "מקס ברנר-הרצליה-גמא",
+          "amount": -22,
+          "currency": "ILS",
+          "identifier": 602857547,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-04T22:00:00.000Z",
+          "description": "פאפא גונס  הרצליה",
+          "amount": -9.9,
+          "currency": "ILS",
+          "identifier": 604114664,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-05T22:00:00.000Z",
+          "description": "שופרסל יש חסד בארות",
+          "amount": -710.11,
+          "currency": "ILS",
+          "identifier": 606556882,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-10T22:00:00.000Z",
+          "description": "ביתא קפה סביון",
+          "amount": -100,
+          "currency": "ILS",
+          "identifier": 629668703,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-10T22:00:00.000Z",
+          "description": "ישראלבודי בע\"מ",
+          "amount": -399,
+          "currency": "ILS",
+          "identifier": 633746106,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-11T22:00:00.000Z",
+          "description": "סלטים",
+          "amount": -30,
+          "currency": "ILS",
+          "identifier": 635763582,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-13T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -19,
+          "currency": "ILS",
+          "identifier": 641830630,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-11T22:00:00.000Z",
+          "description": "הוואנה מיוזיק קלאב",
+          "amount": -50,
+          "currency": "ILS",
+          "identifier": 646243052,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-14T22:00:00.000Z",
+          "description": "טיב טעם - יהוד",
+          "amount": -69.8,
+          "currency": "ILS",
+          "identifier": 650123564,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-14T22:00:00.000Z",
+          "description": "ו.ב.א שירותי הסעדה ב",
+          "amount": -140,
+          "currency": "ILS",
+          "identifier": 650742897,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2023-12-10T22:00:00.000Z",
+          "description": "ישראלבודי בע\"מ",
+          "amount": 399,
+          "currency": "ILS",
+          "identifier": 655266346,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": "זיכוי"
+        },
+        {
+          "date": "2023-12-17T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -56,
+          "currency": "ILS",
+          "identifier": 660466990,
+          "processedDate": "2023-12-19T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

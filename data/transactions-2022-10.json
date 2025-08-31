@@ -1,0 +1,249 @@
+{
+  "month": "2022-10",
+  "fetchedAt": "2025-08-09T08:18:44.647Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 16,
+      "transactions": [
+        {
+          "date": "2022-09-28T21:00:00.000Z",
+          "description": "הפניקס אוטו חובה",
+          "amount": -610,
+          "currency": "ILS",
+          "identifier": 129648877,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": "תשלום 4  מתוך 4"
+        },
+        {
+          "date": "2022-09-28T21:00:00.000Z",
+          "description": "דר דנה גרינפלד",
+          "amount": -2000,
+          "currency": "ILS",
+          "identifier": 129664830,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": "תשלום 4  מתוך 10"
+        },
+        {
+          "date": "2022-09-12T21:00:00.000Z",
+          "description": "מנורה ביטוח רכב פרטי",
+          "amount": -523,
+          "currency": "ILS",
+          "identifier": 181332794,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": "תשלום 3  מתוך 4"
+        },
+        {
+          "date": "2022-08-30T21:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 528010050,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-08-31T21:00:00.000Z",
+          "description": "קופי טיים",
+          "amount": -17,
+          "currency": "ILS",
+          "identifier": 430972520,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-01T21:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -3,
+          "currency": "ILS",
+          "identifier": 435531182,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-04T21:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -23,
+          "currency": "ILS",
+          "identifier": 444257343,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-05T21:00:00.000Z",
+          "description": "סלטים",
+          "amount": -54,
+          "currency": "ILS",
+          "identifier": 449893916,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-07T21:00:00.000Z",
+          "description": "סלטים",
+          "amount": -27,
+          "currency": "ILS",
+          "identifier": 462915096,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-12T21:00:00.000Z",
+          "description": "WOLT",
+          "amount": -106,
+          "currency": "ILS",
+          "identifier": 480612017,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-18T21:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -15,
+          "currency": "ILS",
+          "identifier": 504676666,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-20T21:00:00.000Z",
+          "description": "סלטים",
+          "amount": -27,
+          "currency": "ILS",
+          "identifier": 520783608,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-27T21:00:00.000Z",
+          "description": "הפניקס אלמנטרי",
+          "amount": -487,
+          "currency": "ILS",
+          "identifier": 555043179,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-28T21:00:00.000Z",
+          "description": "סלטים",
+          "amount": -54,
+          "currency": "ILS",
+          "identifier": 561435277,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-12T21:00:00.000Z",
+          "description": "SPOTIFYIL",
+          "amount": -9.95,
+          "currency": "ILS",
+          "identifier": 477265115,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-26T21:00:00.000Z",
+          "description": "PAYPAL  ALIPAY EUR",
+          "amount": -130.97,
+          "currency": "ILS",
+          "identifier": 562052152,
+          "processedDate": "2022-10-01T21:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 8,
+      "transactions": [
+        {
+          "date": "2022-09-21T21:00:00.000Z",
+          "description": "סלטים",
+          "amount": -28,
+          "currency": "ILS",
+          "identifier": 527508325,
+          "processedDate": "2022-10-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-26T21:00:00.000Z",
+          "description": "חב' חשמל מוקד אזורי",
+          "amount": -712.38,
+          "currency": "ILS",
+          "identifier": 544348243,
+          "processedDate": "2022-10-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-27T21:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -49,
+          "currency": "ILS",
+          "identifier": 552132407,
+          "processedDate": "2022-10-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-09-27T21:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -31,
+          "currency": "ILS",
+          "identifier": 562361347,
+          "processedDate": "2022-10-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-01T21:00:00.000Z",
+          "description": "אופט הלפרין הרצליה",
+          "amount": -14.4,
+          "currency": "ILS",
+          "identifier": 570181140,
+          "processedDate": "2022-10-19T21:00:00.000Z",
+          "memo": "הנחה 1.60       ש\"ח חבר-דירקרט"
+        },
+        {
+          "date": "2022-10-01T21:00:00.000Z",
+          "description": "מסעדת מפגש השרון בעמ",
+          "amount": -56,
+          "currency": "ILS",
+          "identifier": 571576824,
+          "processedDate": "2022-10-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-02T21:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -14,
+          "currency": "ILS",
+          "identifier": 576852377,
+          "processedDate": "2022-10-19T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-02T21:00:00.000Z",
+          "description": "סלטים",
+          "amount": -28,
+          "currency": "ILS",
+          "identifier": 582684719,
+          "processedDate": "2022-10-19T21:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

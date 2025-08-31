@@ -1,0 +1,411 @@
+{
+  "month": "2024-12",
+  "fetchedAt": "2025-08-09T09:27:05.422Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 13,
+      "transactions": [
+        {
+          "date": "2024-10-30T22:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 413087087,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-03T22:00:00.000Z",
+          "description": "פז YELLOW הרצליה",
+          "amount": -224.43,
+          "currency": "ILS",
+          "identifier": 322143893,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-03T22:00:00.000Z",
+          "description": "קרן מכבי- חיוב",
+          "amount": -102.79,
+          "currency": "ILS",
+          "identifier": 324205237,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-09T22:00:00.000Z",
+          "description": "פז YELLOW רונית -",
+          "amount": -213.46,
+          "currency": "ILS",
+          "identifier": 350447250,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-16T22:00:00.000Z",
+          "description": "דלק מנטה יהוד",
+          "amount": -199.02,
+          "currency": "ILS",
+          "identifier": 384975345,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-19T22:00:00.000Z",
+          "description": "עיריית מודיעין מכבים",
+          "amount": -50,
+          "currency": "ILS",
+          "identifier": 404935212,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-21T22:00:00.000Z",
+          "description": "פרופיט יהוד - הו\"ק",
+          "amount": -159,
+          "currency": "ILS",
+          "identifier": 417761659,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-23T22:00:00.000Z",
+          "description": "דלק מנטה יהוד",
+          "amount": -221.41,
+          "currency": "ILS",
+          "identifier": 420253452,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-28T22:00:00.000Z",
+          "description": "אנגוס בשרים טירה",
+          "amount": -1057.6,
+          "currency": "ILS",
+          "identifier": 460032782,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-19T22:00:00.000Z",
+          "description": "WEBSHARE  PROXY PLN",
+          "amount": -16.15,
+          "currency": "ILS",
+          "identifier": 400408619,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-15T22:00:00.000Z",
+          "description": "PAYPAL  IHERB LLC",
+          "amount": -269.32,
+          "currency": "ILS",
+          "identifier": 389994118,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-15T22:00:00.000Z",
+          "description": "PAYPAL  SHEIN",
+          "amount": -230.28,
+          "currency": "ILS",
+          "identifier": 394740777,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-24T22:00:00.000Z",
+          "description": "GOOGLE ONE AI PREMIU",
+          "amount": -74.9,
+          "currency": "ILS",
+          "identifier": 425437155,
+          "processedDate": "2024-12-01T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 29,
+      "transactions": [
+        {
+          "date": "2024-11-18T22:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 399670301,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-19T22:00:00.000Z",
+          "description": "סופר זול יהודה",
+          "amount": -67.8,
+          "currency": "ILS",
+          "identifier": 405312631,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-19T22:00:00.000Z",
+          "description": "מסעדת אבו חסן",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 405313680,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-23T22:00:00.000Z",
+          "description": "יקיר שניצל דינר",
+          "amount": -45,
+          "currency": "ILS",
+          "identifier": 422615241,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-24T22:00:00.000Z",
+          "description": "סופר זול יהודה",
+          "amount": -32.9,
+          "currency": "ILS",
+          "identifier": 434439439,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-25T22:00:00.000Z",
+          "description": "סופר זול יהודה",
+          "amount": -13.9,
+          "currency": "ILS",
+          "identifier": 442351498,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-26T22:00:00.000Z",
+          "description": "טבע בריא",
+          "amount": -381.9,
+          "currency": "ILS",
+          "identifier": 447992952,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-26T22:00:00.000Z",
+          "description": "גוד פארם בע\"מ",
+          "amount": -161.31,
+          "currency": "ILS",
+          "identifier": 448225949,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": "הנחה 8.49       ש\"ח חבר-דירקרט"
+        },
+        {
+          "date": "2024-11-26T22:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 449150630,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-27T22:00:00.000Z",
+          "description": "סופר זול יהודה",
+          "amount": -34.9,
+          "currency": "ILS",
+          "identifier": 456589309,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-11-29T22:00:00.000Z",
+          "description": "מקס ברנר-הרצליה-גמא",
+          "amount": -98,
+          "currency": "ILS",
+          "identifier": 462014981,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-01T22:00:00.000Z",
+          "description": "ג.ש מוסך סהר",
+          "amount": -35,
+          "currency": "ILS",
+          "identifier": 475445135,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-01T22:00:00.000Z",
+          "description": "רי באר רמת השרון",
+          "amount": -83,
+          "currency": "ILS",
+          "identifier": 475452877,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-02T22:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 485874252,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-03T22:00:00.000Z",
+          "description": "דלק מנטה יהוד",
+          "amount": -215.54,
+          "currency": "ILS",
+          "identifier": 481687576,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-03T22:00:00.000Z",
+          "description": "סופר זול יהודה",
+          "amount": -106.1,
+          "currency": "ILS",
+          "identifier": 485343064,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-03T22:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 485874254,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-05T22:00:00.000Z",
+          "description": "פז YELLOW צומת נתניה",
+          "amount": -181.25,
+          "currency": "ILS",
+          "identifier": 492909940,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-05T22:00:00.000Z",
+          "description": "סניף קשת טעמים קריית",
+          "amount": -210.77,
+          "currency": "ILS",
+          "identifier": 498775059,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-09T22:00:00.000Z",
+          "description": "סונול שער העליה",
+          "amount": -190.21,
+          "currency": "ILS",
+          "identifier": 509636108,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-11T22:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 526759498,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-12T22:00:00.000Z",
+          "description": "דלק מנטה יהוד",
+          "amount": -124.13,
+          "currency": "ILS",
+          "identifier": 527386260,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-12T22:00:00.000Z",
+          "description": "דלק מנטה יהוד",
+          "amount": -39.5,
+          "currency": "ILS",
+          "identifier": 530179477,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-15T22:00:00.000Z",
+          "description": "פז YELLOW רונית -",
+          "amount": -194.97,
+          "currency": "ILS",
+          "identifier": 539362426,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-15T22:00:00.000Z",
+          "description": "חניון יד חרוצים",
+          "amount": -48,
+          "currency": "ILS",
+          "identifier": 543808844,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-16T22:00:00.000Z",
+          "description": "גוד פארם בע\"מ",
+          "amount": -28.31,
+          "currency": "ILS",
+          "identifier": 547472964,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": "הנחה 1.49       ש\"ח חבר-דירקרט"
+        },
+        {
+          "date": "2024-12-16T22:00:00.000Z",
+          "description": "יקיר שניצל דינר",
+          "amount": -45,
+          "currency": "ILS",
+          "identifier": 552141030,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-17T22:00:00.000Z",
+          "description": "מכבי שרותי בריאות",
+          "amount": -32,
+          "currency": "ILS",
+          "identifier": 552473383,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2024-12-17T22:00:00.000Z",
+          "description": "בית מרקחת הרצליה פית",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 552868985,
+          "processedDate": "2024-12-19T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

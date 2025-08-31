@@ -1,0 +1,294 @@
+{
+  "month": "2022-03",
+  "fetchedAt": "2025-08-09T08:06:43.950Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 14,
+      "transactions": [
+        {
+          "date": "2022-02-21T22:00:00.000Z",
+          "description": "אוניברסיטה הפתוחה",
+          "amount": -588,
+          "currency": "ILS",
+          "identifier": 310632844,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": "תשלום 3  מתוך 5"
+        },
+        {
+          "date": "2022-02-20T22:00:00.000Z",
+          "description": "לאסט פרייס",
+          "amount": -874,
+          "currency": "ILS",
+          "identifier": 440058026,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": "תשלום 2  מתוך 2"
+        },
+        {
+          "date": "2022-02-01T22:00:00.000Z",
+          "description": "קרולינה למקה-גמא",
+          "amount": -450,
+          "currency": "ILS",
+          "identifier": 489503375,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-02T22:00:00.000Z",
+          "description": "סונולהחוף",
+          "amount": -155.99,
+          "currency": "ILS",
+          "identifier": 492037656,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-02T22:00:00.000Z",
+          "description": "סושי מרקט",
+          "amount": -199,
+          "currency": "ILS",
+          "identifier": 494463333,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-02T22:00:00.000Z",
+          "description": "משקאות מנדלסון",
+          "amount": -413,
+          "currency": "ILS",
+          "identifier": 495174873,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-03T22:00:00.000Z",
+          "description": "אחוזות החוף- חניון ס",
+          "amount": -40,
+          "currency": "ILS",
+          "identifier": 498076780,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-09T22:00:00.000Z",
+          "description": "סונולהחוף",
+          "amount": -173.43,
+          "currency": "ILS",
+          "identifier": 517318046,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-14T22:00:00.000Z",
+          "description": "טעינות \"חבר\" טעמים",
+          "amount": -70,
+          "currency": "ILS",
+          "identifier": 538366600,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-17T22:00:00.000Z",
+          "description": "דלק מנטה יהוד-צמרת",
+          "amount": -207.61,
+          "currency": "ILS",
+          "identifier": 549599687,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-23T22:00:00.000Z",
+          "description": "טיקטמאסטר ישראל בע\"מ",
+          "amount": -730,
+          "currency": "ILS",
+          "identifier": 575034791,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-23T22:00:00.000Z",
+          "description": "טעינות \"חבר\" טעמים",
+          "amount": -108,
+          "currency": "ILS",
+          "identifier": 577097100,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-27T22:00:00.000Z",
+          "description": "פז YELLOW סביון",
+          "amount": -212.25,
+          "currency": "ILS",
+          "identifier": 597791771,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-18T22:00:00.000Z",
+          "description": "PAYPAL  BANGGOOD",
+          "amount": -50.6,
+          "currency": "ILS",
+          "identifier": 559229231,
+          "processedDate": "2022-03-01T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 15,
+      "transactions": [
+        {
+          "date": "2022-02-20T22:00:00.000Z",
+          "description": "בירות הרצליה",
+          "amount": -275,
+          "currency": "ILS",
+          "identifier": 563219273,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-20T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -7.5,
+          "currency": "ILS",
+          "identifier": 567593877,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-21T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -35.8,
+          "currency": "ILS",
+          "identifier": 566222250,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-26T22:00:00.000Z",
+          "description": "מש - קר בע\"מ",
+          "amount": -5,
+          "currency": "ILS",
+          "identifier": 594504752,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-02-27T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -8.5,
+          "currency": "ILS",
+          "identifier": 600720202,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-01T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -9,
+          "currency": "ILS",
+          "identifier": 608143465,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-01T22:00:00.000Z",
+          "description": "DJANGO BAR",
+          "amount": -72,
+          "currency": "ILS",
+          "identifier": 609045968,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-01T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -26,
+          "currency": "ILS",
+          "identifier": 614096141,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-07T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -9,
+          "currency": "ILS",
+          "identifier": 630530527,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-09T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -76.5,
+          "currency": "ILS",
+          "identifier": 639984998,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-10T22:00:00.000Z",
+          "description": "פול אנד בר פ\"ת",
+          "amount": -91.8,
+          "currency": "ILS",
+          "identifier": 644868391,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-09T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -7.5,
+          "currency": "ILS",
+          "identifier": 652129673,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-13T22:00:00.000Z",
+          "description": "רשת כוורת בצה\"ל -טלפ",
+          "amount": -25.5,
+          "currency": "ILS",
+          "identifier": 653009907,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-13T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -7.5,
+          "currency": "ILS",
+          "identifier": 661660838,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-03-13T22:00:00.000Z",
+          "description": "קופי טיים צבא הקרייה",
+          "amount": -16,
+          "currency": "ILS",
+          "identifier": 661660839,
+          "processedDate": "2022-03-19T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}

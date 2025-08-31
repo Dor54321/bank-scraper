@@ -48,3 +48,25 @@ export function getStateWithLastImport(users, state) {
   }), lastState);
   return { ...state, lastImport: newLastImport };
 }
+
+export function getLastCompletedMonth(account, state) {
+  if (!state || !state.lastCompletedMonths) {
+    return null;
+  }
+  
+  const accountIdentification = getAccountIdentification(account);
+  const lastMonth = state.lastCompletedMonths[accountIdentification];
+  
+  return lastMonth ? moment(lastMonth, 'YYYY-MM') : null;
+}
+
+export function updateStateWithCompletedMonth(users, completedMonth, state) {
+  const lastCompletedMonths = state.lastCompletedMonths || {};
+  
+  const newLastCompletedMonths = users.reduce((m, u) => ({
+    ...m,
+    [getAccountIdentification(u)]: completedMonth.format('YYYY-MM'),
+  }), lastCompletedMonths);
+  
+  return { ...state, lastCompletedMonths: newLastCompletedMonths };
+}

@@ -1,0 +1,564 @@
+{
+  "month": "2022-11",
+  "fetchedAt": "2025-08-09T08:20:11.211Z",
+  "accountCount": 4,
+  "accounts": {
+    "1131": {
+      "accountNumber": "1131",
+      "index": 3,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "3067": {
+      "accountNumber": "3067",
+      "index": 1,
+      "transactionCount": 58,
+      "transactions": [
+        {
+          "date": "2022-10-28T21:00:00.000Z",
+          "description": "דר דנה גרינפלד",
+          "amount": -2000,
+          "currency": "ILS",
+          "identifier": 129664831,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": "תשלום 5  מתוך 10"
+        },
+        {
+          "date": "2022-10-12T21:00:00.000Z",
+          "description": "מנורה ביטוח רכב פרטי",
+          "amount": -523,
+          "currency": "ILS",
+          "identifier": 181332795,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": "תשלום 4  מתוך 4"
+        },
+        {
+          "date": "2022-09-29T21:00:00.000Z",
+          "description": "דמי חבר מועדון חבר",
+          "amount": -20,
+          "currency": "ILS",
+          "identifier": 652144804,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-07T21:00:00.000Z",
+          "description": "א.ל.מ סחר 2000 בע\"מ-",
+          "amount": -568.1,
+          "currency": "ILS",
+          "identifier": 591752298,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": "הנחה 29.90      ש\"ח חבר"
+        },
+        {
+          "date": "2022-10-10T21:00:00.000Z",
+          "description": "ג אר  היינמן טרמינל",
+          "amount": -696.68,
+          "currency": "ILS",
+          "identifier": 605305387,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-26T21:00:00.000Z",
+          "description": "כביש 6 חוצה צפון בע\"",
+          "amount": -4.45,
+          "currency": "ILS",
+          "identifier": 682936707,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-27T21:00:00.000Z",
+          "description": "הפניקס אלמנטרי",
+          "amount": -424,
+          "currency": "ILS",
+          "identifier": 689725165,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-27T21:00:00.000Z",
+          "description": "הפניקס אלמנטרי",
+          "amount": -489,
+          "currency": "ILS",
+          "identifier": 689725166,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-27T21:00:00.000Z",
+          "description": "AMAZON COM",
+          "amount": 9.96,
+          "currency": "ILS",
+          "identifier": 683906679,
+          "processedDate": "2022-10-29T21:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "SPAR MAGYARORSZAG KF",
+          "amount": -17,
+          "currency": "ILS",
+          "identifier": 620182820,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "OFFICE DEPOT",
+          "amount": -10.58,
+          "currency": "ILS",
+          "identifier": 620183091,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "BITE BAKERY CAFFE",
+          "amount": -15.89,
+          "currency": "ILS",
+          "identifier": 620183123,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "BITE BAKERY CAFFE",
+          "amount": -6.21,
+          "currency": "ILS",
+          "identifier": 620183125,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "GYO GYSZERTA R",
+          "amount": -32.47,
+          "currency": "ILS",
+          "identifier": 620183474,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "HELLOPAY KERESKEDO",
+          "amount": -21.56,
+          "currency": "ILS",
+          "identifier": 620183769,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "HELLOPAY KERESKEDO",
+          "amount": -21.38,
+          "currency": "ILS",
+          "identifier": 620183771,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "HELLOPAY KERESKEDO",
+          "amount": -10.25,
+          "currency": "ILS",
+          "identifier": 620183780,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "HELLOPAY KERESKEDO",
+          "amount": -43.55,
+          "currency": "ILS",
+          "identifier": 620183782,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "HELLOPAY KERESKEDO",
+          "amount": -3.41,
+          "currency": "ILS",
+          "identifier": 620183783,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-13T21:00:00.000Z",
+          "description": "HELLOPAY KERESKEDO",
+          "amount": -20.55,
+          "currency": "ILS",
+          "identifier": 620183788,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-14T21:00:00.000Z",
+          "description": "STARBUCKS OKTOGON",
+          "amount": -8.47,
+          "currency": "ILS",
+          "identifier": 622202261,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-14T21:00:00.000Z",
+          "description": "CCC 2213 BPEST V R S",
+          "amount": -1150.17,
+          "currency": "ILS",
+          "identifier": 622245893,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-14T21:00:00.000Z",
+          "description": "BERSHKA",
+          "amount": -159.45,
+          "currency": "ILS",
+          "identifier": 622298547,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-14T21:00:00.000Z",
+          "description": "HELLOPAY KERESKEDO",
+          "amount": -6.71,
+          "currency": "ILS",
+          "identifier": 623963112,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-14T21:00:00.000Z",
+          "description": "HELLOPAY KERESKEDO",
+          "amount": -14.1,
+          "currency": "ILS",
+          "identifier": 623963113,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-15T21:00:00.000Z",
+          "description": "MOL NYRT  KISKER  60",
+          "amount": -5.02,
+          "currency": "ILS",
+          "identifier": 623962288,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-15T21:00:00.000Z",
+          "description": "MOL NYRT  KISKER  60",
+          "amount": -15.93,
+          "currency": "ILS",
+          "identifier": 623962290,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-15T21:00:00.000Z",
+          "description": "INDIAN JEWEL RESTAUR",
+          "amount": -187.34,
+          "currency": "ILS",
+          "identifier": 628980435,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-16T21:00:00.000Z",
+          "description": "CESKA SPORITELNA  A",
+          "amount": -157.43,
+          "currency": "ILS",
+          "identifier": 628937944,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-16T21:00:00.000Z",
+          "description": "ZONA",
+          "amount": -18.55,
+          "currency": "ILS",
+          "identifier": 628943618,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-16T21:00:00.000Z",
+          "description": "CZE01031",
+          "amount": -295.92,
+          "currency": "ILS",
+          "identifier": 628965827,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-16T21:00:00.000Z",
+          "description": "DUPLEX",
+          "amount": -59.88,
+          "currency": "ILS",
+          "identifier": 628980425,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-16T21:00:00.000Z",
+          "description": "DUPLEX",
+          "amount": -88.4,
+          "currency": "ILS",
+          "identifier": 628980426,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-16T21:00:00.000Z",
+          "description": "DUPLEX",
+          "amount": -19.69,
+          "currency": "ILS",
+          "identifier": 628980427,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-16T21:00:00.000Z",
+          "description": "DUPLEX",
+          "amount": -29.95,
+          "currency": "ILS",
+          "identifier": 628980430,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-16T21:00:00.000Z",
+          "description": "DUPLEX",
+          "amount": -9.25,
+          "currency": "ILS",
+          "identifier": 628980431,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-17T21:00:00.000Z",
+          "description": "H M HENNES MAURITZ C",
+          "amount": -111.95,
+          "currency": "ILS",
+          "identifier": 635263456,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-17T21:00:00.000Z",
+          "description": "GOOUT NET",
+          "amount": -105.5,
+          "currency": "ILS",
+          "identifier": 635414190,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-17T21:00:00.000Z",
+          "description": "PEPE JEANS LONDON",
+          "amount": -301.39,
+          "currency": "ILS",
+          "identifier": 635425351,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-17T21:00:00.000Z",
+          "description": "PENNY REVOLUCNI 7",
+          "amount": -95.54,
+          "currency": "ILS",
+          "identifier": 635426733,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-18T21:00:00.000Z",
+          "description": "LEKARNA V DLOUHE",
+          "amount": -46.75,
+          "currency": "ILS",
+          "identifier": 640250481,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-18T21:00:00.000Z",
+          "description": "LEKARNA V DLOUHE",
+          "amount": -51.96,
+          "currency": "ILS",
+          "identifier": 640250484,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-18T21:00:00.000Z",
+          "description": "GAUFRE",
+          "amount": -20.94,
+          "currency": "ILS",
+          "identifier": 640266659,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-18T21:00:00.000Z",
+          "description": "OMV 2016",
+          "amount": -7.94,
+          "currency": "ILS",
+          "identifier": 640267199,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-18T21:00:00.000Z",
+          "description": "KEMP OSTRUZNO",
+          "amount": -104.2,
+          "currency": "ILS",
+          "identifier": 644439625,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-18T21:00:00.000Z",
+          "description": "KEMP OSTRUZNO",
+          "amount": -41.41,
+          "currency": "ILS",
+          "identifier": 644439627,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-18T21:00:00.000Z",
+          "description": "KEMP OSTRUZNO",
+          "amount": -20.7,
+          "currency": "ILS",
+          "identifier": 644439628,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-26T21:00:00.000Z",
+          "description": "DUNKIN  DAMSTRAAT",
+          "amount": -20.68,
+          "currency": "ILS",
+          "identifier": 683738602,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-26T21:00:00.000Z",
+          "description": "CCV KFC AMSTERDAM DA",
+          "amount": -39.05,
+          "currency": "ILS",
+          "identifier": 685270163,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-26T21:00:00.000Z",
+          "description": "THE WATERHOLE",
+          "amount": -10.7,
+          "currency": "ILS",
+          "identifier": 685298517,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-26T21:00:00.000Z",
+          "description": "THE WATERHOLE",
+          "amount": -24.96,
+          "currency": "ILS",
+          "identifier": 685298518,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-28T21:00:00.000Z",
+          "description": "NS AMSTERDAM CENTRAA",
+          "amount": -26.74,
+          "currency": "ILS",
+          "identifier": 691804674,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-28T21:00:00.000Z",
+          "description": "NS BEVERWIJK  KIOSK",
+          "amount": -26.74,
+          "currency": "ILS",
+          "identifier": 691804709,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-29T21:00:00.000Z",
+          "description": "NS UITGEEST",
+          "amount": -22.64,
+          "currency": "ILS",
+          "identifier": 697421870,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-29T21:00:00.000Z",
+          "description": "SPAR",
+          "amount": -97.53,
+          "currency": "ILS",
+          "identifier": 697525804,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-29T21:00:00.000Z",
+          "description": "BIJ DE BUURVROUW",
+          "amount": -339.62,
+          "currency": "ILS",
+          "identifier": 697525864,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-30T22:00:00.000Z",
+          "description": "FOODEXPLORE",
+          "amount": -258.24,
+          "currency": "ILS",
+          "identifier": 701583085,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        },
+        {
+          "date": "2022-10-12T21:00:00.000Z",
+          "description": "SPOTIFYIL",
+          "amount": -9.95,
+          "currency": "ILS",
+          "identifier": 612504434,
+          "processedDate": "2022-11-01T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    },
+    "6561": {
+      "accountNumber": "6561",
+      "index": 0,
+      "transactionCount": 0,
+      "transactions": []
+    },
+    "9392": {
+      "accountNumber": "9392",
+      "index": 2,
+      "transactionCount": 1,
+      "transactions": [
+        {
+          "date": "2022-11-15T22:00:00.000Z",
+          "description": "העברה ב BIT בנה\"פ",
+          "amount": -200,
+          "currency": "ILS",
+          "identifier": 767720351,
+          "processedDate": "2022-11-19T22:00:00.000Z",
+          "memo": ""
+        }
+      ]
+    }
+  }
+}
